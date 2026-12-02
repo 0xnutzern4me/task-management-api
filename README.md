@@ -1,6 +1,6 @@
 # Task Management REST API
 
-![CI](https://github.com/<your-username>/task-management-api/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/0xnutzern4me/task-management-api/actions/workflows/ci.yml/badge.svg)
 
 A REST API for managing tasks, built with **Django REST Framework** and **MySQL**.
 It features JWT authentication, role-based permissions, pagination/filtering, strict input
